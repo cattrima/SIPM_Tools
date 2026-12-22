@@ -1,0 +1,99 @@
+# ==========================================
+# SiPM_Tools - Git Ignore
+# ==========================================
+
+# --- Experimental data ---
+Data/
+data/
+*.root
+*.ROOT
+*.csv
+*.dat
+*.raw
+*.bin
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+.env
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- ROOT / C++ ---
+*.pcm
+*.d
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+*.rootmap
+*.rootlogon.C~
+*.C_ACLiC*
+*_ACLiC_dict*
+*_ACLiC_dict_rdict.pcm
+
+# --- Compilation / Build ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.make
+*.dep
+
+# --- LabVIEW ---
+*.aliases
+*.lvlps
+*.lvproj.user
+*.lvuser
+*.lvtmp
+*.lvlibp
+*.lvclassp
+*.llb
+*.vi~
+*.bak
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.temp
+*.cache
+*.lock
+core
+core.*
+
+# --- Backup files ---
+*.bak
+*.old
+*.orig
+*.rej
+*.backup
+*.autosave
